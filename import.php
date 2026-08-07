@@ -2,7 +2,7 @@
 
 require_once __DIR__ . '/vendor/autoload.php';
 
-use MeiliSearch\Client;
+use Meilisearch\Client;
 
 $client = new Client('http://meili:7700');
 
