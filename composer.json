@@ -2,7 +2,6 @@
     "name": "alexanderglueck/meilisearch-test",
     "require": {
         "meilisearch/meilisearch-php": "^1.16",
-        "guzzlehttp/guzzle": "^7.2",
-        "http-interop/http-factory-guzzle": "^1.2"
+        "guzzlehttp/guzzle": "^7.2"
     }
 }

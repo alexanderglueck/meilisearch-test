@@ -1,4 +1,3 @@
-version: '3.7'
 services:
   web:
     image: nginx:latest
@@ -18,8 +17,8 @@ services:
       - ./:/app
 
   meili:
-    image: getmeili/meilisearch
+    image: getmeili/meilisearch:v1.52
     ports:
     - "7700:7700"
     volumes:
-    - ./meili/data.ms:/data.ms
+    - ./meili/data.ms:/meili_data/data.ms
